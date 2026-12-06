@@ -45,7 +45,3 @@ Sou desenvolvedor Full-Stack com formação em Gestão da Tecnologia da Informa�
 
 ---
 
-
-⭐ **Obrigado pela visita!** Se gostou do meu perfil, dê uma ⭐ nos meus repositórios que você achar interessante!
-
-<img src="https://raw.githubusercontent.com/trinib/trinib/main/images/footer.svg" width="100%">
