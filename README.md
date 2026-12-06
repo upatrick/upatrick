@@ -46,4 +46,6 @@ Sou desenvolvedor Full-Stack com formação em Gestão da Tecnologia da Informa�
 </div>
 
 ---
+## 💻 Linguagens mais utilizadas
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight)
