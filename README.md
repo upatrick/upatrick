@@ -48,4 +48,4 @@ Sou desenvolvedor Full-Stack com formação em Gestão da Tecnologia da Informa�
 ---
 ## 💻 Linguagens mais utilizadas
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=upatrick&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=upatrick&layout=compact&theme=tokyonight)
